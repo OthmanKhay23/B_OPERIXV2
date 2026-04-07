@@ -1,0 +1,24 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# IDE
+.idea/
+*.iml
+.eclipse/
+.classpath
+.project
+.settings/
+*.swp
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spring Boot logs
+*.log
+logs/
